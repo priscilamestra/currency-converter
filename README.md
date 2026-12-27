@@ -1,6 +1,10 @@
 # Real-Time Currency Converter (BRL Base)
 
-![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![API Integration](https://img.shields.io/badge/API-Integration-0A66C2?style=flat-square) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white) ![MIT License](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)
+![Python](img/readme-badges/python.svg)
+![Streamlit](img/readme-badges/streamlit.svg)
+![API Integration](img/readme-badges/api-integration.svg)
+![uv](img/readme-badges/uv.svg)
+![MIT License](img/readme-badges/mit-license.svg)
 
 🚀 **Live Demo:** [Try the application](https://currency-converter-real.streamlit.app/)
 
