@@ -1,8 +1,17 @@
+import math
+
 from currency_converter import brl_to
 
 print("Conversor de Moedas em tempo real (base BRL)")
 
-valor = float(input("Digite um valor em reais (BRL): "))
+try:
+    valor = float(input("Digite um valor em reais (BRL): "))
+except ValueError:
+    raise SystemExit("Erro: digite um valor numérico em reais.") from None
+
+if not math.isfinite(valor) or valor <= 0:
+    raise SystemExit("Erro: digite um valor finito maior que zero.")
+
 moeda = input("Para qual moeda? (USD/EUR/GBP/CHF): ")
 
 try:
